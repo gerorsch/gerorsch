@@ -1,0 +1,31 @@
+# Hi, I'm George Queiroz 👋
+
+AI/ML engineer and researcher from Recife, Brazil. I build **knowledge graphs, graph-augmented retrieval (GraphRAG) and graph neural networks**, with a focus on **legal AI**: making retrieval over court decisions and legislation auditable and measurable.
+
+- 🎓 M.Sc. in Applied Informatics (UFRPE, 2026) · B.Sc. in Computer Science (UFRPE, 2026) · LL.B. (UFPE)
+- ⚖️ Judicial advisor at the Court of Justice of Pernambuco (TJPE) since 2014, so I know the domain I build for
+- 📄 Author at **JURIX 2026** (International Conference on Legal Knowledge and Information Systems)
+
+## Featured work
+
+| Project | What it is |
+|---|---|
+| [**legal-kg-bench**](https://github.com/gerorsch/legal-kg-bench) | Open legal knowledge graph and retrieval benchmark for auditable graph-augmented RAG. Dataset on Zenodo: [10.5281/zenodo.21270504](https://doi.org/10.5281/zenodo.21270504) |
+| [**SDJ**](https://github.com/gerorsch/SDJ) | Distributed system for legal document processing and LLM-assisted drafting of court rulings: 8 containerized services (Next.js, FastAPI, Celery, RabbitMQ, Elasticsearch, PostgreSQL, Nginx) |
+| [**BrainPromptGAT**](https://github.com/gerorsch/BrainPromptGAT) | Graph Attention Network adaptation of BrainPrompt for brain-network (fMRI connectome) classification with PyTorch Geometric |
+| [**gic**](https://github.com/gerorsch/gic) + [**CoP CT&I-PE site**](https://gerorsch.github.io/site-teste-/) | CAPES + Scopus data pipeline → OML ontology → RDF knowledge graph, with a static dashboard that answers natural-language questions via in-browser SPARQL |
+| [**rl_imitating_learning**](https://github.com/gerorsch/rl_imitating_learning) | Imitation learning with Godot RL Agents |
+
+## Publications
+
+- **Graph-Augmented Retrieval for Legal Question Answering: Decisive at Retrieval, Bounded by the Generator.** G. J. Queiroz, A. C. A. Nascimento, P. B. C. Miranda. *Legal Knowledge and Information Systems — JURIX 2026*, Frontiers in Artificial Intelligence and Applications, vol. 436, pp. 157–168. IOS Press. [doi:10.3233/FAIA261386](https://doi.org/10.3233/FAIA261386)
+
+## Tech
+
+**ML/AI:** Python · PyTorch · PyTorch Geometric · LLMs & RAG · information retrieval · NLP
+**Knowledge graphs:** RDF · SPARQL · OML ontologies
+**Engineering:** FastAPI · Docker · PostgreSQL · Elasticsearch · RabbitMQ / Celery · AWS
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/george-queiroz/)
