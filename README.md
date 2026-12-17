@@ -22,9 +22,9 @@ AI/ML engineer and researcher from Recife, Brazil. I build **knowledge graphs, g
 
 ## Tech
 
-**ML/AI:** Python · PyTorch · PyTorch Geometric · LLMs & RAG · information retrieval · NLP
-**Knowledge graphs:** RDF · SPARQL · OML ontologies
-**Engineering:** FastAPI · Docker · PostgreSQL · Elasticsearch · RabbitMQ / Celery · AWS
+- **ML/AI:** Python · PyTorch · PyTorch Geometric · LLMs & RAG · information retrieval · NLP
+- **Knowledge graphs:** RDF · SPARQL · OML ontologies
+- **Engineering:** FastAPI · Docker · PostgreSQL · Elasticsearch · RabbitMQ / Celery · AWS
 
 ## Contact
 
